@@ -1,0 +1,48 @@
+# DDDReminderOptimizer 配置文件
+
+# 数据路径配置
+data_paths:
+  # DDD消耗数据CSV路径
+  ddd_consumption_csv: "data/sample_ddd_consumption.csv"
+  # 抗菌药物提醒日志CSV路径
+  reminder_log_csv: "data/sample_reminder_log.csv"
+  # 科室映射表路径
+  department_mapping_csv: "data/department_mapping.csv"
+
+# 数据格式配置
+data_format:
+  # CSV编码
+  csv_encoding: "utf-8"
+  # 日期格式列表（按优先级）
+  date_formats:
+    - "%Y-%m-%d"
+    - "%Y/%m/%d"
+    - "%Y%m%d"
+    - "%Y-%m-%d %H:%M:%S"
+
+# 分析参数配置
+analysis:
+  # EWMA平滑参数
+  ewma_alpha: 0.3
+  # 相关系数最小样本数
+  min_correlation_samples: 5
+  # 低效提醒阈值（有效性评分）
+  inefficiency_threshold: 40
+
+# 日志配置
+logging:
+  level: "INFO"
+  log_dir: "logs"
+  log_file: "ddd_reminder_optimizer.log"
+  max_bytes: 10485760  # 10MB
+  backup_count: 5
+
+# 科室名称标准化配置
+normalization:
+  # 科室名称后缀列表（用于标准化）
+  dept_suffixes:
+    - "科"
+    - "部"
+    - "室"
+    - "病区"
+    - "病区"

@@ -1,0 +1,16 @@
+{
+  "total_reminders": 471,
+  "total_ddd_consumption": 16268.0,
+  "avg_effectiveness_score": 76.04,
+  "total_aggregates": 5,
+  "inefficient_count": 0,
+  "summary": {
+    "total_dept_drug_combinations": 5,
+    "effective_combinations": 5,
+    "ineffective_combinations": 0,
+    "avg_effectiveness_score": 76.04,
+    "total_reminders": 471,
+    "total_ddd_consumption": 16268.0,
+    "inefficiency_rate": "0.0%"
+  }
+}
